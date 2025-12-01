@@ -1,0 +1,6 @@
+name: Video Razor
+description: A minimal Android video trimmer with nondestructive editing, precision zoom for frame-accurate trimming, and instant sharing.
+repository: https://github.com/franzaps/videorazor
+icon: icon.png
+assets:
+  - app/build/outputs/apk/release/app-release.apk
